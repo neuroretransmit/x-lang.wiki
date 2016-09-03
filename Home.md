@@ -20,3 +20,7 @@ make run-&lt;filename&gt;
 <pre>
 make run-tests
 </pre>
+
+## KDevelop Gotchas
+
+Right click on the project and navigate to Open Configuration->Includes/Imports and add src/ as an include directory. This way the includes in the tests work properly.
