@@ -1,17 +1,17 @@
 Welcome to the lang-x wiki!
 
-## Build requirements
+### Build requirements
 
 * gcc
 * valgrind
 
-## How to build
+### How to build
 
 <pre>
 $ make clean all
 </pre>
 
-## How to run
+### How to run
 
 <pre>
 make run-&lt;filename&gt;
@@ -21,6 +21,6 @@ make run-&lt;filename&gt;
 make run-tests
 </pre>
 
-## KDevelop Gotchas
+### KDevelop Gotchas
 
 Right click on the project and navigate to Open Configuration->Includes/Imports and add src/ as an include directory. This way the includes in the tests work properly.
