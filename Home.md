@@ -13,6 +13,8 @@ $ make clean all
 
 ### How to run
 
+Where &lt;filename&gt; is the name of a file without the .x extension in directory res...
+
 <pre>
 make run-&lt;filename&gt;
 </pre>
