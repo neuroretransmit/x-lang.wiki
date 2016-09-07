@@ -1,0 +1,1 @@
+Just examine my style, it will probably be run through a source formatter anyways... However, you should use my util/mem_utils.h::destroy(ptr) instead of free(). Try to follow my style for dynamic ctors/dtors. Other than that, groove on. NO LEAKS.
