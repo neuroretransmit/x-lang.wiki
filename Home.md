@@ -2,8 +2,9 @@ Welcome to the lang-x wiki!
 
 ### Build requirements
 
-* gcc
-* valgrind
+* GCC/G++
+* Valgrind
+* Doxygen
 
 ### How to build
 
