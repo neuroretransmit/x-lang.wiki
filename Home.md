@@ -2,6 +2,7 @@ Welcome to the lang-x wiki!
 
 ### Build requirements
 
+* LLVM-C
 * GCC/G++
 * Valgrind
 * Doxygen
